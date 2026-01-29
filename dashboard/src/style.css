@@ -1,0 +1,230 @@
+@theme {
+
+    /*  color */
+    /* Primary Colors */
+    --color-primary-p000: #D4FBF9;
+    --color-primary-p100: #AEEFEB;
+    --color-primary-p200: #6BD9D3;
+    --color-primary-p300: #2CBFBA;
+    --color-primary-p400: #009F90;
+    --color-primary-p500: #007A77;
+    --color-primary-p600: #006260;
+    --color-primary-p700: #004B49;
+    --color-primary-p800: #003233;
+
+    /* Neutral Colors */
+    --color-neutral-n100: #FFFFFF;
+    --color-neutral-n200: #F6F8F8;
+    --color-neutral-n300: #E4EAEA;
+    --color-neutral-n400: #A9B3B1;
+    --color-neutral-n500: #6A7675;
+    --color-neutral-n600: #3C4D4D;
+    --color-neutral-n700: #1E2A2A;
+    --color-neutral-n800: #001413;
+
+    /* Secondary Success Colors */
+    --color-secondary-success-s100: #D7FDD7;
+    --color-secondary-success-s200: #A8F5A8;
+    --color-secondary-success-s300: #6FE86F;
+    --color-secondary-success-s400: #27C727;
+    --color-secondary-success-s500: #009A3F;
+
+    /* Secondary Warning Colors */
+    --color-secondary-warning-w100: #FFECD1;
+    --color-secondary-warning-w200: #FFD8A6;
+    --color-secondary-warning-w300: #FFB35E;
+    --color-secondary-warning-w400: #FF9731;
+    --color-secondary-warning-w500: #B35F0B;
+
+    /* Secondary Error Colors */
+    --color-secondary-error-e100: #FFEBEB;
+    --color-secondary-error-e200: #FFC8C7;
+    --color-secondary-error-e300: #F28581;
+    --color-secondary-error-e400: #E94E4E;
+    --color-secondary-error-e500: #B12D2D;
+
+    /* Secondary Info Colors */
+    --color-secondary-info-i100: #E5F4FF;
+    --color-secondary-info-i200: #B8E2FF;
+    --color-secondary-info-i300: #79CAFF;
+    --color-secondary-info-i400: #3DA8FF;
+    --color-secondary-info-i500: #0068CC;
+
+    /* Secondary Forecast_AI Colors */
+    --color-secondary-forecast-ai-f100: #F3EEFF;
+    --color-secondary-forecast-ai-f200: #E0D6F8;
+    --color-secondary-forecast-ai-f300: #C3A8F0;
+    --color-secondary-forecast-ai-f400: #A379E8;
+    --color-secondary-forecast-ai-f500: #7640C6;
+
+    /* Graph Aqua-Mint */
+    --color-graph-aqua-mint-aqua100: #E6FBFA;
+    --color-graph-aqua-mint-aqua200: #A9EFEC;
+    --color-graph-aqua-mint-aqua300: #4FE2DC;
+    --color-graph-aqua-mint-aqua400: #12B8B3;
+    --color-graph-aqua-mint-aqua500: #018C88;
+
+    /* Graph Green-Seafoam */
+    --color-graph-green-seafoam-green100: #CFF7E6;
+    --color-graph-green-seafoam-green200: #B6F2D8;
+    --color-graph-green-seafoam-green300: #62E1A7;
+    --color-graph-green-seafoam-green400: #22B579;
+    --color-graph-green-seafoam-green500: #00784F;
+
+    /* Graph Peach-Glow */
+    --color-graph-peach-glow-peach100: #FFF4E5;
+    --color-graph-peach-glow-peach200: #FFD9A8;
+    --color-graph-peach-glow-peach300: #FFB35E;
+    --color-graph-peach-glow-peach400: #FF9731;
+    --color-graph-peach-glow-peach500: #C96B0C;
+
+    /* Graph Red-Coral */
+    --color-graph-red-coral-red100: #FFF0EF;
+    --color-graph-red-coral-red200: #FBCBC9;
+    --color-graph-red-coral-red300: #F28581;
+    --color-graph-red-coral-red400: #E94E4E;
+    --color-graph-red-coral-red500: #B12D2D;
+
+    /* Graph Blue-Sky */
+    --color-graph-blue-sky-blue100: #EBFBFF;
+    --color-graph-blue-sky-blue200: #C4F0FF;
+    --color-graph-blue-sky-blue300: #82DCFF;
+    --color-graph-blue-sky-blue400: #38BDF8;
+    --color-graph-blue-sky-blue500: #0B88B2;
+
+    /* Graph Violet-Spark */
+    --color-graph-violet-spark-violet100: #F6F2FF;
+    --color-graph-violet-spark-violet200: #E0D6F8;
+    --color-graph-violet-spark-violet300: #C3A8F0;
+    --color-graph-violet-spark-violet400: #A379E8;
+    --color-graph-violet-spark-violet500: #7640C6;
+
+    /* Graph Yellow-Cream */
+    --color-graph-yellow-cream-yellow100: #FFFBE9;
+    --color-graph-yellow-cream-yellow200: #FFF5BA;
+    --color-graph-yellow-cream-yellow300: #FFE27A;
+    --color-graph-yellow-cream-yellow400: #FFD347;
+    --color-graph-yellow-cream-yellow500: #D9A600;
+
+    /* Graph Grey-Cloud */
+    --color-graph-grey-cloud-grey100: #E2E3E3;
+    --color-graph-grey-cloud-grey200: #B2B7B7;
+    --color-graph-grey-cloud-grey300: #505353;
+    --color-graph-grey-cloud-grey400: #282929;
+    --color-graph-grey-cloud-grey500: #001413;
+
+
+
+    /* radius */
+    --radius-none: 0px;
+    --radius-xs: 2px;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-2xl: 24px;
+    --radius-full: 1000px;
+
+
+
+    /* height and width */
+  --size-2: 2px;
+  --size-4: 4px;
+  --size-6: 6px;
+  --size-8: 8px;
+  --size-10: 10px;
+  --size-12: 12px;
+  --size-14: 14px;
+  --size-18: 18px;
+  --size-20: 20px;
+  --size-22: 22px;
+  --size-24: 24px;
+  --size-28: 28px;
+  --size-30: 30px;
+  --size-32: 32px;
+  --size-36: 36px;
+  --size-40: 40px;
+  --size-44: 44px;
+  --size-48: 48px;
+  --size-56: 56px;
+  --size-64: 64px;
+  --size-72: 72px;
+  --size-80: 80px;
+  --size-96: 96px;
+  --size-112: 112px;
+  --size-128: 128px;
+  --size-140: 140px;
+  --size-160: 160px;
+
+
+  /* Stroke / Border Width */
+--stroke-none: 0px;
+--stroke-hairline: 0.5px;
+--stroke-sm: 1px;
+--stroke-md: 2px;
+--stroke-lg: 3px;
+
+
+/* Spacing */
+--space-0: 0px;
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-7: 32px;
+--space-8: 40px;
+--space-9: 48px;
+--space-10: 64px;
+
+
+ /* font Weight */
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+
+    /* font-size */
+  --text-xs: 0.6875rem;  /* 11px */
+  --text-sm: 0.75rem;    /* 12px */
+  --text-base: 0.875rem;   /* 14px */
+  --text-lg: 1rem;   /* 16px */
+  --text-xl: 1.125rem;   /* 18px */
+  --text-20: 1.25rem;   /* 20px */
+  --text-2xl: 1.375rem;   /* 22px */
+  --text-3xl: 1.75rem;   /* 28px */
+  --text-4xl: 2.5rem;   /* 40px */
+
+
+
+
+  /* box shadow */
+  /* shadow - small */
+  --X-sm-Layer-1: 0;
+  --Y-sm-Layer-1: 2px;
+  --Blur-sm-Layer-1: 4px;
+  --Spread-sm-Layer-1: 0;
+  --Color-sm-Layer-1: rgba(0, 0, 0, 0.10);
+
+  --X-sm-Layer-2: 0;
+  --Y-sm-Layer-2: 1px;
+  --Blur-sm-Layer-2: 2px;
+  --Spread-sm-Layer-2: 0;
+  --Color-sm-Layer-2: rgba(0, 0, 0, 0.08);
+
+  /* shadow - xs */
+  --X-xs-Layer-1: 0;
+  --Y-xs-Layer-1: 1px;
+  --Blur-xs-Layer-1: 2px;
+  --Spread-xs-Layer-1: 0;
+  --Color-xs-Layer-1: rgba(0, 0, 0, 0.08);
+
+  --X-xs-Layer-2: 0;
+  --Y-xs-Layer-2: 0;
+  --Blur-xs-Layer-2: 1px;
+  --Spread-xs-Layer-2: 0;
+  --Color-xs-Layer-2: rgba(0, 0, 0, 0.05);
+
+}
